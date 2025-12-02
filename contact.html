@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Shaeel Hasepatil">
+        <title>Contact-Unity Pharma Chemicals</title>
+        <meta name="description" content="Unity Pharma Chemicals - Leading Pharmaceutical Chemical Manufacturer">
+        <link rel="stylesheet" href="styles.css">
+        <script src="contact.js"></script>
+    </head>
+    <body>
+        <header class="site-header">
+            <nav class="nav">
+            <div class="brand">
+            <img class="logo" src="Unity 2.jpg" alt="Unity Pharma Chemicals">
+            <h1>Unity Pharma Chemicals</h1>
+            </div>
+            <a id="space" href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="what we do.html">What We Do</a>
+            <a href="why-us.html">Why Us</a>
+            <a href="review.html">Reviews</a>
+            <a href="contact.html" class="active">Contact</a>
+            </nav>
+        </header>
+        <main>
+        <h1 class="heading">Contact Us</h1>
+        <p id="tagline">Get in touch with our team to discuss your pharmaceutical chemical needs</p>    
+        <section class="content">
+            <div class="side" id="block">
+            <form id="myform" onsubmit="return validateform()">
+                <fieldset class="form">
+                    <h2 style="color:  #5dabe6;">Send Us a Message</h2>
+                    <label for="Fullname">Full Name: *</label><br>
+                    <input type="text" id="Fullname" name="name" placeholder="Shaeel Patil"><br><br>
+                    <label for="mail">Email Address: *</label><br>
+                    <input type="email" id="mail" name="Email_address" placeholder="shaeel@example.com"><br><br>
+                    <label for="Company">Company Name: *</label><br>
+                    <input type="text" id="Company" name="company_name" placeholder="Your Company"><br><br>
+                    <label for="number">Phone Number: *<br>+91</label>
+                    <input type="tel" id="number" name="mobile_number" placeholder="1234567890"><br><br>
+                    <label for="Message">Message: *</label><br>
+                    <textarea placeholder="Tell us about your requirements" name="para" id="Message" rows="5"></textarea><br><br>
+                    <button type="submit" name="Send" id="submit">Send Message</button>
+                    <p id="result" class="msg"></p>
+                </fieldset>
+            </form>
+            </div>
+            <div class="side">
+                <h2 style="color:  #5dabe6;text-align: center;">Get In Touch</h2>
+                <p style="text-align: center;">Have questions about our products or services? Our team is here to help you find the
+                   right solution for your pharmaceutical needs.</p>
+                   <div class="box">
+                    <h4>Address</h4>
+                    <p id="contact"> A-53.68 Kopargaon Industrial Co-op Estate Ltd., Station Road, Kopargaon. Dist.- Ahmednagar Maharashtra (India)</p>
+                   </div><br>
+                   <div class="box">
+                    <h4>Phone</h4>
+                    <p id="contact">+91 9876543210</p>
+                   </div><br>
+                   <div class="box">
+                    <h4>Email</h4>
+                    <p id="contact"> info@unitypharma.com
+                    <a href="mailto:info@unitypharma.com">Send Email</a></p>
+                   </div><br>
+                   <div class="box">
+                    <h4>Business Hours</h4>
+                    <p id="contact"> Mon-Fri: 9:00 AM - 6:00 PM</p>
+                   </div>
+            </div>
+        </section>        
+        </main>
+
+        <footer class="foot">
+            <hr>
+            <small>© 2025 Unity Pharma Chemicals.All rights reserved by Shaeel Hasepatil.</small>
+        </footer>
+    </body>
+</html>
